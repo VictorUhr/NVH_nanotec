@@ -1,0 +1,4 @@
+# This file is used to specify the dependencies for the project.
+# It is recommended to use a virtual environment for Python projects.
+# python==3.10
+wheel
